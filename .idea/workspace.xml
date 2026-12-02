@@ -5,13 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d186ec65-f449-4ac3-b472-ffc45ad0941a" name="Changes" comment="Vjezbe 6 i 7">
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Vjezbe_6/Calculator.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/Vjezbe_6/Calculator.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Vjezbe_6/Calculator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Vjezbe_6/Calculator.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Vjezbe_7/KonverzijaValuta.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/Vjezbe_7/KonverzijaValuta.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Vjezbe_7/KonverzijaValuta.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Vjezbe_7/KonverzijaValuta.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Vjezbe_7/Ocjena.form" beforeDir="false" afterPath="$PROJECT_DIR$/src/Vjezbe_7/Ocjena.form" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Vjezbe_7/Ocjena.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Vjezbe_7/Ocjena.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,7 +14,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="15" />
+    <option name="cachedIndexableFilesCount" value="87" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -126,18 +121,26 @@
     "Application.DogShelterManagementSystem.executor": "Run",
     "Application.HelloJava.executor": "Run",
     "Application.Izazov1.executor": "Run",
+    "Application.KonverzijaValuta.executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.Ocjena.executor": "Run",
     "Application.Sedmica4.Main.executor": "Run",
+    "Application.Vjezbe_6.Calculator.executor": "Run",
     "Application.Zadatak1VizitKarta.executor": "Run",
     "Application.Zadatak2KarticaLika.executor": "Run",
     "Application.Zadatak3VrijemeIgranja.executor": "Run",
     "Application.Zadatak4ProsjekOcjena.executor": "Run",
     "Application.Zadatak5KorisnickoIme.executor": "Run",
+    "Downloaded.Files.Path.Enabled": "false",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "UI_DESIGNER_EDITOR_MODE.UIDesignerToolWindowManager.WIDTH": "482",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
@@ -153,6 +156,9 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "C:/Users/Admin/IdeaProjects/Vjezbe-2/src/Main.java",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
     "settings.editor.selected.configurable": "preferences.pluginManager",
     "to.speed.mode.migration.done": "true"
   }
@@ -165,20 +171,26 @@
       <recent name="" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.Ocjena">
-    <configuration name="DogShelterManagementSystem" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="DogShelterManagementSystem" />
-      <module name="Vjezbe-2" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="Application.Vjezbe_9.financeapp.Main">
     <configuration name="KonverzijaValuta" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Vjezbe_7.KonverzijaValuta" />
       <module name="Vjezbe-2" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="Vjezbe_7.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="financeapp.Main" />
+      <module name="Vjezbe-2" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="financeapp.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -199,19 +211,6 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Sedmica4.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Sedmica4.Main" />
-      <module name="Vjezbe-2" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="Sedmica4.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <configuration name="Vjezbe_6.Calculator" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Vjezbe_6.Calculator" />
       <module name="Vjezbe-2" />
@@ -225,20 +224,33 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="Vjezbe_9.financeapp.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="Vjezbe_9.financeapp.Main" />
+      <module name="Vjezbe-2" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="Vjezbe_9.financeapp.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <list>
+      <item itemvalue="Application.Main" />
+      <item itemvalue="Application.Vjezbe_9.financeapp.Main" />
       <item itemvalue="Application.KonverzijaValuta" />
       <item itemvalue="Application.Ocjena" />
       <item itemvalue="Application.Vjezbe_6.Calculator" />
-      <item itemvalue="Application.DogShelterManagementSystem" />
-      <item itemvalue="Application.Sedmica4.Main" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.Vjezbe_9.financeapp.Main" />
+        <item itemvalue="Application.Main" />
         <item itemvalue="Application.Ocjena" />
         <item itemvalue="Application.KonverzijaValuta" />
         <item itemvalue="Application.Vjezbe_6.Calculator" />
-        <item itemvalue="Application.Sedmica4.Main" />
-        <item itemvalue="Application.DogShelterManagementSystem" />
       </list>
     </recent_temporary>
   </component>
